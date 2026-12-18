@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "chatmux",
-      "source": "./chatmux",
+      "source": "./",
       "description": "Use verified and experimental web AI chat providers through local browser sessions."
     }
   ],
