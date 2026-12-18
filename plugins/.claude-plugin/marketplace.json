@@ -1,0 +1,16 @@
+{
+  "name": "prsnl-plugins",
+  "owner": {
+    "name": "Harsh Bafna"
+  },
+  "plugins": [
+    {
+      "name": "chatmux",
+      "source": "./chatmux",
+      "description": "Use verified and experimental web AI chat providers through local browser sessions."
+    }
+  ],
+  "metadata": {
+    "description": "Personal Claude Code plugins."
+  }
+}

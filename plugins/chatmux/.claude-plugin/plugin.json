@@ -1,0 +1,10 @@
+{
+  "name": "chatmux",
+  "version": "0.1.0",
+  "description": "Access verified (ChatGPT, Gemini, Perplexity) and experimental AI web chats through local browser sessions.",
+  "author": {
+    "name": "Harsh Bafna"
+  },
+  "license": "MIT",
+  "keywords": ["chatmux", "llm", "chatgpt", "gemini", "perplexity", "browser", "mcp", "fanout"]
+}

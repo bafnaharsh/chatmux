@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chatmux": {
+      "command": "uv",
+      "args": ["run", "--quiet", "--directory", "${CLAUDE_PLUGIN_ROOT}", "chatmux", "mcp"]
+    }
+  }
+}
